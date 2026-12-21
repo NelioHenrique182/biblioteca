@@ -8,5 +8,9 @@ public class Main {
         System.out.println(livro2.getTitulo());
         System.out.println(livro1.isDisponivel());
 
+        Leitor leitor1 = new Leitor("João Silva", "123456789", "joao.2@gmail.com", "Rua A, 123", "123.456.789-00");
+        System.out.println(leitor1.getNome());
+        System.out.println(leitor1.getTelefone());
+
     }
 }
