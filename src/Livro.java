@@ -1,19 +1,12 @@
-public class Livro {
+public class Livro extends Item {
 
-    private String titulo;
     private String autor;
     private String categoria;
-    private boolean disponivel;
 
     public Livro(String titulo, String autor, String categoria) {
-        this.titulo = titulo;
+        super(titulo);
         this.autor = autor;
         this.categoria = categoria;
-        this.disponivel = true; // Por padrão, o livro está disponível
-    }
-
-    public String getTitulo() {
-        return titulo;
     }
 
     public String getAutor() {
@@ -24,11 +17,6 @@ public class Livro {
         return categoria;
     }
 
-    public boolean isDisponivel() {
-        return disponivel;
+
     }
 
-    public void setDisponivel(boolean disponivel) {
-        this.disponivel = disponivel;
-    }
-}

@@ -12,5 +12,11 @@ public class Main {
         System.out.println(leitor1.getNome());
         System.out.println(leitor1.getTelefone());
 
+        Revista revista1 = new Revista("Revista Exemplo", 5, "Editora ABC");
+        System.out.println(revista1.getTitulo());
+        System.out.println(revista1.getEdicao());
+        System.out.println(revista1.isDisponivel());
+
+
     }
 }
