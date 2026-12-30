@@ -1,4 +1,4 @@
-public class Item {
+public abstract class Item {
 
     private String titulo;
     private boolean disponivel;
@@ -20,9 +20,7 @@ public class Item {
         this.disponivel = disponivel;
     }
 
-    public String apresentar() {
-        return titulo;
-    }
+    public abstract String apresentar();
 
     public String statusDisponibilidade() {
         return disponivel ? "disponivel" : "emprestado";
