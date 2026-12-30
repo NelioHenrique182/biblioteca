@@ -33,6 +33,13 @@ public class Main {
         System.out.println("Devolver até: " + emprestimo1.getDataDevolucao());
         System.out.println(livro1.apresentar());
 
+        Biblioteca biblioteca = new Biblioteca();
+        biblioteca.cadastrarItem(livro1);
+        biblioteca.cadastrarItem(revista1);
+        biblioteca.cadastrarLeitor(leitor1);
+        biblioteca.cadastrarEmprestimo(emprestimo1);
+        biblioteca.listarItens();
+
 
     }
 }
