@@ -16,7 +16,7 @@ public class Main {
 
         Revista revista1 = new Revista("Revista Exemplo", 5, "Editora ABC");
         System.out.println(revista1.getTitulo());
-        System.out.println(revista1.getEdicao());
+        System.out.println("Edição : " + revista1.getEdicao());
         System.out.println(revista1.isDisponivel());
 
         ArrayList<Item> itens = new ArrayList<>();
@@ -26,6 +26,12 @@ public class Main {
         for (Item item : itens) {
             System.out.println(item.apresentar());
         }
+
+        Emprestimo emprestimo1 = new Emprestimo(leitor1, livro1);
+        livro1.setDisponivel(false);
+        System.out.println(emprestimo1.getLeitor().getNome() + " pegou " + emprestimo1.getItem().getTitulo());
+        System.out.println("Devolver até: " + emprestimo1.getDataDevolucao());
+        System.out.println(livro1.apresentar());
 
 
     }

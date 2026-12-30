@@ -19,7 +19,7 @@ public class Revista extends Item {
 
     @Override
     public String apresentar() {
-        return getTitulo() + "- edição" +   edicao + " (" + editora + ")" + " - " + statusDisponibilidade();
+        return getTitulo() + "- edição " +   edicao + " (" + editora + ")" + " - " + statusDisponibilidade();
     }
 
 
