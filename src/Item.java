@@ -19,4 +19,12 @@ public class Item {
     public void setDisponivel(boolean disponivel) {
         this.disponivel = disponivel;
     }
+
+    public String apresentar() {
+        return titulo;
+    }
+
+    public String statusDisponibilidade() {
+        return disponivel ? "disponivel" : "emprestado";
+    }
 }

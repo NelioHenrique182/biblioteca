@@ -1,3 +1,5 @@
+import java.util.ArrayList;
+
 public class Main {
     public static void main(String[] args) {
 
@@ -16,6 +18,14 @@ public class Main {
         System.out.println(revista1.getTitulo());
         System.out.println(revista1.getEdicao());
         System.out.println(revista1.isDisponivel());
+
+        ArrayList<Item> itens = new ArrayList<>();
+        itens.add(livro1);
+        itens.add(revista1);
+
+        for (Item item : itens) {
+            System.out.println(item.apresentar());
+        }
 
 
     }

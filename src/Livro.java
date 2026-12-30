@@ -17,6 +17,10 @@ public class Livro extends Item {
         return categoria;
     }
 
+    @Override
+    public String apresentar() {
+        return getTitulo() + "-" + autor + " (" + categoria + ")" + " - " + statusDisponibilidade();   }
+
 
     }
 
